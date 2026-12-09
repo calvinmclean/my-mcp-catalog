@@ -1,0 +1,8 @@
+type: vmcp
+entryKey: ping-echo-ui-created
+displayName: Ping Echo UI Created
+description: N/A
+components:
+  - id: ping-echo-ui
+    name: ping echo UI
+    mcpServerCatalogEntryKey: obot::default-ping-echo-ui-created-39c89ab6kx857
