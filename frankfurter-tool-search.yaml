@@ -1,8 +1,9 @@
-name: Frankfurter Tool Search
-entryKey: frankfurter-tool-search
-shortDescription: Currency information and exchange rates with Tool Search
+name: Frankfurter Header Demo
+entryKey: frankfurter-header
+shortDescription: Currency information and exchange rates with a demo header
 description: |
-  Frankfurter with Tool Search, exclusions, and a demonstration header input.
+  Frankfurter with a demonstration header input. Tool Search and tool
+  exclusions are applied by the Frankfurter Tool Search vMCP.
   Frankfurter does not require authentication. Enter a dummy token value,
   not a real token from another service.
 runtime: openapi
@@ -10,10 +11,6 @@ openAPIConfig:
   source:
     url: https://api.frankfurter.dev/v2/openapi.json
   baseURL: https://api.frankfurter.dev/v2
-  toolSearch: true
-  exclude:
-    - method: GET
-      pathPattern: "^/providers/"
 config:
   - key: Authorization
     name: Example API token

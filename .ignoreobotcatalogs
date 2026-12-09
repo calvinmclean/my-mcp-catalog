@@ -1,3 +1,4 @@
 .github/*
 frankfurter.yaml
 frankfurter-tool-search.yaml
+vmcps/frankfurter-tool-search-vmcp.yaml

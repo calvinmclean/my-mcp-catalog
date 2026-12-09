@@ -1,0 +1,20 @@
+type: vmcp
+entryKey: frankfurter-tool-search
+displayName: Frankfurter Tool Search
+description: Frankfurter with Tool Search enabled and the /providers/ tools disabled.
+toolSearch: true
+components:
+  - id: frankfurter
+    name: Frankfurter
+    mcpServerCatalogEntryKey: frankfurter-header
+    configuration:
+      - key: Authorization
+        policy: userAllowed
+    # Tool names are the spec's operationIds for the GET /providers/... paths.
+    toolOverrides:
+      - name: getProvider
+        enabled: false
+      - name: getProviderRates
+        enabled: false
+      - name: getProviderRate
+        enabled: false
