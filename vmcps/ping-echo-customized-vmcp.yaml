@@ -23,3 +23,22 @@ components:
         enabled: false
       - name: echo
         enabled: true
+# Profiles are additive grants. allowedTools uses upstream tool names (before
+# prefix/override) and must be enabled on the component; omit it for all tools.
+profiles:
+  - name: Everyone
+    subjects:
+      - type: selector
+        id: "*"
+    vmcpPermissions:
+      allowedComponents:
+        ping-echo-configured:
+          allowedTools:
+            - echo
+  - name: Admins
+    subjects:
+      # Replace with a real group ID from your auth provider.
+      - type: group
+        id: admins
+    vmcpPermissions:
+      allowAllComponents: true
