@@ -1,0 +1,8 @@
+type: vmcp
+entryKey: google-drive-workspace
+displayName: Google Drive Workspace
+description: Exposes the Obot-managed Google Drive workspace catalog entry through a vMCP.
+components:
+  - id: google-drive-workspace
+    name: Google Drive Workspace
+    mcpServerCatalogEntryKey: obot::default-google-drive-workspace-a6de9bc26m744
