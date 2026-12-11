@@ -1,0 +1,8 @@
+name: DeepWiki Tunnel Smoke Test
+entryKey: terraform-tunnel-smoke
+shortDescription: Public DeepWiki MCP endpoint for testing Terraform tunnel assignments
+description: Tests assigning an Obot tunnel to a synced remote MCP entry with a fixed URL.
+icon: https://github.githubassets.com/favicons/favicon.svg
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.deepwiki.com/mcp
