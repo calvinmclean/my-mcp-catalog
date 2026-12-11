@@ -4,5 +4,7 @@
   description: Tests assigning an Obot tunnel to a synced remote MCP entry with a fixed URL.
   icon: https://github.githubassets.com/favicons/favicon.svg
   runtime: remote
+  minObotVersion: v0.30.0
   remoteConfig:
     fixedURL: https://mcp.deepwiki.com/mcp
+    tunnelRequired: true
