@@ -1,0 +1,29 @@
+type: vmcp
+entryKey: e2e-access-vmcp
+displayName: E2E Access vMCP
+description: Combines the E2E DeepWiki and GitOps fixtures with user and group access profiles.
+components:
+  - id: deepwiki
+    name: E2E Terraform DeepWiki
+    mcpServerCatalogEntryKey: obot::default-e2e-terraform-deepwiki-6ffc6feal82lq
+    configuration:
+      - key: ASDF
+        policy: userAllowed
+  - id: gitops-fixture
+    name: E2E GitOps Fixture
+    mcpServerCatalogEntryKey: e2e-gitops-fixture
+profiles:
+  - name: Calvin Test
+    subjects:
+      # calvin+test@obot.ai, from search_users.
+      - type: user
+        id: "3"
+    vmcpPermissions:
+      allowedComponents:
+        deepwiki: {}
+  - name: Power Users Plus
+    subjects:
+      - type: obotGroup
+        id: power-user-plus
+    vmcpPermissions:
+      allowAllComponents: true
