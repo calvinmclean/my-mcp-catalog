@@ -1,0 +1,8 @@
+type: vmcp
+entryKey: e2e-gitops-fixture-vmcp
+displayName: E2E GitOps Fixture vMCP
+description: Exposes the Git-synced E2E GitOps Fixture entry.
+components:
+  - id: e2e-gitops-fixture
+    name: E2E GitOps Fixture
+    mcpServerCatalogEntryKey: e2e-gitops-fixture

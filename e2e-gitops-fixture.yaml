@@ -1,6 +1,6 @@
 name: E2E GitOps Fixture
 entryKey: e2e-gitops-fixture
-shortDescription: Git-synced fixture for the #89 e2e test
+shortDescription: "Git-synced fixture for the #89 e2e test"
 runtime: remote
 minObotVersion: v0.30.0
 remoteConfig:

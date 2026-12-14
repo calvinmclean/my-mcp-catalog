@@ -1,0 +1,9 @@
+type: vmcp
+entryKey: e2e-terraform-deepwiki-vmcp
+displayName: E2E Terraform DeepWiki vMCP
+description: Exposes the Terraform-created E2E Terraform DeepWiki entry.
+components:
+  - id: e2e-terraform-deepwiki
+    name: E2E Terraform DeepWiki
+    # Instance-specific ID of the Terraform-managed entry; changes if it is recreated.
+    mcpServerCatalogEntryKey: obot::default-e2e-terraform-deepwiki-6ffc6feal82lq
