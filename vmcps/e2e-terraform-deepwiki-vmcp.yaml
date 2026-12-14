@@ -7,3 +7,7 @@ components:
     name: E2E Terraform DeepWiki
     # Instance-specific ID of the Terraform-managed entry; changes if it is recreated.
     mcpServerCatalogEntryKey: obot::default-e2e-terraform-deepwiki-6ffc6feal82lq
+    configuration:
+      # Required env var added to the entry in Obot; each user supplies it.
+      - key: ASDF
+        policy: userAllowed
