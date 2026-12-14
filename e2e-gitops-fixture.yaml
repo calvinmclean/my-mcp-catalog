@@ -1,0 +1,7 @@
+name: E2E GitOps Fixture
+entryKey: e2e-gitops-fixture
+shortDescription: Git-synced fixture for the #89 e2e test
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.deepwiki.com/mcp
+  tunnelRequired: true
