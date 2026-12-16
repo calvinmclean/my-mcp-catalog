@@ -1,7 +1,7 @@
 type: vmcp
 entryKey: team-tools
 displayName: Team Tools
-description: Ping Echo and Google Drive for the team (field-issues #89 e2e).
+description: "Ping Echo and Google Drive for the team (field-issues #89 e2e)."
 components:
   - id: ping-echo
     name: Ping Echo

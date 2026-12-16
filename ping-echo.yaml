@@ -7,7 +7,7 @@ description: |
   - echo: echoes a provided message
 runtime: containerized
 containerizedConfig:
-  image: ghcr.io/calvinmclean/mcp-ping-echo:latest
+  image: ghcr.io/calvinmclean/mcp-ping-echo:main
   port: 8080
   path: /mcp
   startupTimeoutSeconds: 60
