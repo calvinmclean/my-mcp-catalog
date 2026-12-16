@@ -1,0 +1,30 @@
+type: vmcp
+entryKey: team-tools
+displayName: Team Tools
+description: Ping Echo and Google Drive for the team (field-issues #89 e2e).
+components:
+  - id: ping-echo
+    name: Ping Echo
+    mcpServerCatalogEntryKey: ping-echo
+  - id: google-drive
+    name: Google Drive Workspace
+    # UI-created entry, referenced by Obot ID (from search_mcp_catalog_entries).
+    mcpServerCatalogEntryKey: obot::default-google-drive-workspace-a6de9bc26m744
+profiles:
+  - id: calvin-all
+    name: Calvin (all tools)
+    subjects:
+      - type: user
+        id: "2" # calvin@obot.ai
+    vmcpPermissions:
+      allowAllComponents: true
+  - id: test-echo-only
+    name: Test user (echo only)
+    subjects:
+      - type: user
+        id: "3" # calvin+test@obot.ai
+    vmcpPermissions:
+      allowedComponents:
+        ping-echo:
+          allowedTools:
+            - echo
