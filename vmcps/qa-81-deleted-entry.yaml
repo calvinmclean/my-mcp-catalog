@@ -5,9 +5,13 @@ components:
   - id: keep
     name: Context7 A
     mcpServerCatalogEntryKey: obot::default-context7-a-bdc2690c8rr64
-  - id: doomed
-    name: Context7 B
-    mcpServerCatalogEntryKey: obot::default-context7-b-b0cda07ewrz4r
+  - id: templated
+    name: Context7 Template
+    mcpServerCatalogEntryKey: obot::default-context7-template-b9cd17d8wqzfs
+    configuration:
+      - key: SUB
+        policy: fixed
+        value: mcp
 profiles:
   - id: everyone
     name: everyone
@@ -18,5 +22,5 @@ profiles:
       allowedComponents:
         keep:
           allowedTools: null
-        doomed:
+        templated:
           allowedTools: null
