@@ -9,6 +9,9 @@ components:
   - id: context7
     name: Context7 Terraform
     mcpServerCatalogEntryKey: obot::default-qa-81-context7-terraform-29f4083agg925
+  - id: context7-oauth
+    name: Context7 OAuth Terraform
+    mcpServerCatalogEntryKey: obot::default-qa-81-context7-oauth-terraform-48f65ac5tx5fs
 profiles:
   - id: qa-81-allowed
     name: QA 81 Allowed User
