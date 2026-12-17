@@ -1,0 +1,19 @@
+type: vmcp
+entryKey: qa-81-obot-refs
+displayName: QA 81 Obot References
+description: "Composes a UI-created entry and a Terraform-created entry by obot:: reference."
+components:
+  - id: canva
+    name: Canva Static OAuth
+    mcpServerCatalogEntryKey: obot::default-canva-remote-test-static-oauth-15422ab58m8t5
+  - id: context7
+    name: Context7 Terraform
+    mcpServerCatalogEntryKey: obot::default-qa-81-context7-terraform-29f4083agg925
+profiles:
+  - id: qa-81-allowed
+    name: QA 81 Allowed User
+    subjects:
+      - type: user
+        id: "414"
+    vmcpPermissions:
+      allowAllComponents: true
