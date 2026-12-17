@@ -1,0 +1,22 @@
+type: vmcp
+entryKey: qa-81-deleted-entry
+displayName: QA 81 Deleted Entry
+components:
+  - id: keep
+    name: Context7 A
+    mcpServerCatalogEntryKey: obot::default-context7-a-bdc2690c8rr64
+  - id: doomed
+    name: Context7 B
+    mcpServerCatalogEntryKey: obot::default-context7-b-b0cda07ewrz4r
+profiles:
+  - id: everyone
+    name: everyone
+    subjects:
+      - type: selector
+        id: "*"
+    vmcpPermissions:
+      allowedComponents:
+        keep:
+          allowedTools: null
+        doomed:
+          allowedTools: null
